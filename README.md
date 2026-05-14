@@ -61,8 +61,8 @@ Final Answer
 ## 1. Clone Repository
 
 ```bash
-git clone <your-repo-url>
-cd <your-project-folder>
+git clone https://github.com/rahulsing23/RAG-with-ollama.git
+
 ```
 
 ---
